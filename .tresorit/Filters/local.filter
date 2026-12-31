@@ -1,0 +1,26 @@
+# Tresorit Workspace Sync Filter (temp/build/cache files)
+[Ignore] //.git
+[Ignore] //.gradle
+[Ignore] //build
+[Ignore] //target
+[Ignore] //out
+[Ignore] //bin
+[Ignore] //node_modules
+[Ignore] //dist
+[Ignore] //venv
+[Ignore] //.venv
+[Ignore] //__pycache__
+[Ignore] //.cxx
+[Ignore] //.externalNativeBuild
+[Ignore] //.vite
+[Ignore] //.angular
+[Ignore] //.next
+[Ignore] //.kotlin
+[Ignore] //.pytest_cache
+[Ignore] //.mypy_cache
+[Ignore] //.ruff_cache
+[Ignore] //*.class
+[Ignore] //*.pyc
+[Ignore] //*.pyo
+[Ignore] //*.log
+[Ignore] //*.hprof
